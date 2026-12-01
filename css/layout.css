@@ -41,7 +41,7 @@ body {
 
 
 /* ========================================
-   MAIN PAGE LAYOUT
+   MAIN CONTENT
 ======================================== */
 
 #main-content {
@@ -51,7 +51,7 @@ body {
     margin: 120px auto;
     display: flex;
     flex-direction: column;
-    gap: 96px;
+    gap: 48px;
 }
 
 
@@ -69,7 +69,6 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 10px;
     flex-basis: 50%;
 }
 
@@ -86,50 +85,26 @@ body {
 #portfolio-header-text-container {
     display: flex;
     flex-direction: column;
-    gap: 34px;
+    gap: 24px;
     flex-basis: 50%;
 }
 
 
 /* ========================================
-   ABOUT SECTION
+   CONTENT SECTIONS
 ======================================== */
 
-#about-section {
+#about-section,
+#education,
+#interests-projects,
+#my-work-section {
     display: flex;
     flex-direction: column;
     gap: 16px;
 }
 
-.about-section-content {
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
-}
-
-
-/* ========================================
-   EDUCATION SECTION
-======================================== */
-
-#education {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-}
-
+.about-section-content,
 .education-section-content {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-}
-
-
-/* ========================================
-   INTERESTS & PROJECTS
-======================================== */
-
-#interests-projects {
     display: flex;
     flex-direction: column;
     gap: 16px;
@@ -140,25 +115,17 @@ body {
    PROJECT SECTION
 ======================================== */
 
-#my-work-section {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-}
-
 .projects-container {
     display: flex;
-    gap: 34px 16px;
     flex-wrap: wrap;
+    gap: 34px 16px;
 }
-
-/* Project Cards */
 
 .project-card {
     max-width: calc((100% - 32px) / 3);
     display: flex;
     flex-direction: column;
-    gap: 34px;
+    gap: 24px;
 }
 
 .project-card-text-container {
@@ -179,7 +146,9 @@ body {
    PROJECT PAGES
 ======================================== */
 
-#project-header {
+#project-header,
+#project-details,
+#project-gallery {
     display: flex;
     flex-direction: column;
     gap: 16px;
@@ -190,28 +159,16 @@ body {
     height: auto;
 }
 
-#project-details {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-}
-
 .project-details-content {
     display: flex;
     flex-direction: column;
-    gap: 34px;
+    gap: 24px;
 }
 
 
 /* ========================================
    PROJECT GALLERY
 ======================================== */
-
-#project-gallery {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-}
 
 .project-gallery-content {
     display: flex;
@@ -242,9 +199,21 @@ body {
 
 @media only screen and (max-width: 800px) {
 
+    body {
+        background: linear-gradient(
+            to right,
+            #e9edf3 0%,
+            #e9edf3 4%,
+            #ffffff 4%,
+            #ffffff 96%,
+            #e9edf3 96%,
+            #e9edf3 100%
+        );
+    }
+
     #main-content {
         margin: 100px auto;
-        gap: 72px;
+        gap: 40px;
     }
 
     #portfolio-header {
@@ -259,18 +228,6 @@ body {
     .project-card {
         max-width: calc((100% - 16px) / 2);
     }
-
-    body {
-        background: linear-gradient(
-            to right,
-            #e9edf3 0%,
-            #e9edf3 4%,
-            #ffffff 4%,
-            #ffffff 96%,
-            #e9edf3 96%,
-            #e9edf3 100%
-        );
-    }
 }
 
 
@@ -283,7 +240,7 @@ body {
     #main-content {
         width: calc(100% - 40px);
         margin: 80px auto;
-        gap: 56px;
+        gap: 36px;
     }
 
     #portfolio-header {
@@ -299,12 +256,12 @@ body {
 
     #portfolio-header-image-container,
     #portfolio-header-text-container {
-        flex-basis: auto;
         width: 100%;
+        flex-basis: auto;
     }
 
     #portfolio-header-text-container {
-        gap: 20px;
+        gap: 16px;
     }
 
     .project-card {
